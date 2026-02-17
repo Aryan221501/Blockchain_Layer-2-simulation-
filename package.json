@@ -1,0 +1,47 @@
+{
+  "name": "layer2-implementation",
+  "version": "1.0.0",
+  "description": "Educational Layer-2 blockchain implementation using Optimistic Rollup architecture",
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/layer2-implementation.git"
+  },
+  "keywords": [
+    "blockchain",
+    "layer2",
+    "ethereum",
+    "optimistic-rollup",
+    "scaling",
+    "merkle-tree",
+    "smart-contracts",
+    "solidity",
+    "web3"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "start": "node dist/server.js",
+    "build": "tsc",
+    "dev": "ts-node src/server.ts"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ethers": "^6.9.0",
+    "merkletreejs": "^0.3.11",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.10.0",
+    "@types/cors": "^2.8.17",
+    "hardhat": "^2.19.0",
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
